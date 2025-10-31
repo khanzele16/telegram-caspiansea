@@ -1,0 +1,28 @@
+{
+  "name": "telegram-caspiansea",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@grammyjs/conversations": "^2.1.0",
+    "@grammyjs/hydrate": "^1.6.0",
+    "@grammyjs/i18n": "^1.1.2",
+    "@grammyjs/storage-free": "^2.5.1",
+    "dotenv": "^17.2.3",
+    "form-data": "^4.0.4",
+    "grammy": "^1.38.3",
+    "minio": "^8.0.6",
+    "mongoose": "^8.19.2",
+    "nodemon": "^3.1.10"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "@types/node-fetch": "^2.6.13"
+  }
+}
